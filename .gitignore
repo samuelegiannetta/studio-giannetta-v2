@@ -1,0 +1,8 @@
+/*
+!/website
+!/copy
+!/.github
+!/.gitignore
+website/node_modules
+website/dist
+!/assets
